@@ -83,8 +83,8 @@ final class RecordingStore: ObservableObject {
 
     /// Emits a recording's id after `setSpeakerName` changed one of its
     /// speaker names (set, renamed or cleared). That is every rename the user
-    /// makes, an accepted suggestion, voice recognition's auto-match and the
-    /// calendar namer; a pass re-keying the ids does not go through it. The
+    /// makes, an accepted suggestion, and voice recognition's auto-match.
+    /// A pass re-keying the ids does not go through it. The
     /// summarizer listens, because its summary attributes things to speakers
     /// by name and goes stale when one changes (`RecordingSummarizer`).
     let speakerNamesEdited = PassthroughSubject<UUID, Never>()
